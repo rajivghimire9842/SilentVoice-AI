@@ -90,3 +90,10 @@ If Ollama is not running, the backend automatically falls back to deterministic 
 - `POST /api/alerts/{alert_id}/acknowledge` — Acknowledge a clinical alert
 - `WS /ws/edge` — Edge vision telemetry ingestion
 - `WS /ws/dashboard` — Real-time dashboard broadcast stream
+
+
+## Team & Contributors
+
+This project was collaboratively designed and developed by:
+- Rajiv Ghimire (@rajivghimire9842) — Backend Architecture, WebSocket Telemetry & System Integration
+- Srijan Regmi (@SrijanRegmi011) — Edge Computer Vision Pipeline & 3D Anatomical Frontend
